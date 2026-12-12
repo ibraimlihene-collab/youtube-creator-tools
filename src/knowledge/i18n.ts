@@ -1,5 +1,9 @@
 import type { Language } from './model';
 export const ar = {
+  siteAccessTitle: 'دخول المالك',
+  siteAccessHelp: 'أغلق جلستك عند الانتهاء. تسجيل الخروج لا يحذف ملاحظاتك أو بيانات المتصفح.',
+  siteAccessLogout: 'قفل المساحة وتسجيل الخروج',
+
   brainQueued: "قُبل طلب المراجعة في الخلفية. سيظهر التقرير عند اكتماله؛ القبول ليس تأكيد نجاح التحليل.",
   deploymentNeeded: "التشغيل المستقل يحتاج نشر التطبيق على Netlify؛ لا يعمل داخل معاينة Vite.",
   jobNotQueued: "لم يقبل الخادم تشغيل المراجعة؛ لم يُسجّل نجاح.",
@@ -519,6 +523,10 @@ export const ar = {
 } as const;
 export type Key = keyof typeof ar;
 export const fr: Record<Key, string> = {
+  siteAccessTitle: 'Accès du propriétaire',
+  siteAccessHelp: 'Fermez votre session après utilisation. La déconnexion conserve vos notes et vos données dans ce navigateur.',
+  siteAccessLogout: 'Verrouiller et se déconnecter',
+
   brainQueued: "Examen accepté en arrière-plan. Le bilan apparaîtra après exécution ; acceptation ne signifie pas analyse réussie.",
   deploymentNeeded: "Déploiement Netlify nécessaire ; exécution autonome indisponible dans Vite.",
   jobNotQueued: "Exécution non acceptée par le serveur ; aucun succès enregistré.",

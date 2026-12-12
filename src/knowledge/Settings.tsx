@@ -63,6 +63,13 @@ export default function Settings() {
   return (
     <div data-testid="page-settings" className="uko-settings-grid">
       <div>
+        <section className="uko-panel" data-testid="owner-access-settings">
+          <h2><ShieldCheck size={18} /> {t('siteAccessTitle')}</h2>
+          <p>{t('siteAccessHelp')}</p>
+          <form method="post" action="/logout">
+            <button type="submit" className="uko-button">{t('siteAccessLogout')}</button>
+          </form>
+        </section>
         <section className="uko-panel">
           <div className="uko-section-heading">
             <h2>

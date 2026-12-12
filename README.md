@@ -2,7 +2,7 @@
 
 The default entry now opens **Universal Knowledge OS**, an Arabic/French, browser-local knowledge and learning application at `/knowledge`. The existing creator toolkit remains available at `/creator`, `/app`, `/dashboard` and `/tools/*`.
 
-Start the frontend with `npm ci` and `npm run dev:app -- --host 0.0.0.0 --port 5173`. Knowledge OS needs no API key or backend. Run `bun run check` followed by `bun run test:changed` for the new workspace.
+Start the frontend with `npm ci` and `npm run dev:app -- --host 0.0.0.0 --port 5173`. Serving the site now requires server-only owner credentials; local knowledge records need no external provider. See [private access activation](docs/PRIVATE-ACCESS.md). Run `bun run check` followed by `bun run test:changed` for the new workspace.
 
 Read the [complete application guide](docs/KNOWLEDGE-OS.md) for architecture, implemented features, deployment, daily/weekly usage, privacy, backup/recovery and the remaining AI/integration roadmap. The [test report](docs/KNOWLEDGE-OS-TEST-REPORT.md) separates actual verification from remaining limitations.
 
@@ -13,6 +13,10 @@ Read the [complete application guide](docs/KNOWLEDGE-OS.md) for architecture, im
 Professional AI platform for YouTube creators — **50 tools**, bilingual (EN/AR), privacy-first.
 
 **Live:** [youtube-creator-tools.netlify.app](https://youtube-creator-tools.netlify.app/)
+
+## Owner-only website
+
+All pages, assets, documents and APIs require owner login, enforced by Netlify Edge and by the Vite development/preview server. Set server-only `KNOWLEDGE_OWNER_EMAIL` and `KNOWLEDGE_OWNER_PASSWORD` (20+ characters) before starting or deploying; missing configuration closes the site with HTTP 503. Repository visibility alone does not protect a deployed URL. The existing live site remains public until this change is deployed and anonymous access is checked. Read [activation, logout and old-deploy limitations](docs/PRIVATE-ACCESS.md).
 
 ## Security (read this)
 

@@ -2,9 +2,10 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { knowledgeBrainPreview } from './scripts/knowledge-brain-vite.mjs'
+import { privateSitePreview } from './scripts/private-site-vite.mjs'
 
 export default defineConfig({
-  plugins: [knowledgeBrainPreview(), react(), tailwindcss()],
+  plugins: [privateSitePreview(), knowledgeBrainPreview(), react(), tailwindcss()],
   server: {
     proxy: {
       '/api': {
